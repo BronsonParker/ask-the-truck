@@ -12,7 +12,7 @@ async function askTruck () {
     }
 
     answer.textContent = "";
-    statusTest.textContent = "Thinking...";
+    statusText.textContent = "Thinking...";
 
     try {
            const response = await fetch(proxyUrl, {
